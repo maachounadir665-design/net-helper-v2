@@ -127,4 +127,5 @@
     <string name="telemetry_awaiting_permission">Awaiting permission</string>
     <string name="wifi_status_permission_note">Grant Location &amp; Wi-Fi permission to unlock live RSSI, channel band, and link speed telemetry.</string>
     <string name="connection_info_permission_locked">Grant Location &amp; Wi-Fi permission to unlock SSID, local IP, gateway, and active routing details.</string>
+    <string name="input_placeholder_wlan">Enter SSID (e.g. wlanaa2b0f)</string>
 </resources>
