@@ -67,8 +67,8 @@ jobs:
           STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD }}
           KEY_STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-          ALIAS: upload
-          KEY_ALIAS: upload
+          ALIAS: ${{ secrets.ALIAS }}
+          KEY_ALIAS: ${{ secrets.ALIAS }}
         run: ./gradlew assembleRelease
 
       - name: Sign Release APK
@@ -77,7 +77,7 @@ jobs:
         with:
           releaseDirectory: app/build/outputs/apk/release
           signingKeyBase64: ${{ secrets.SIGNING_KEY }}
-          alias: upload
+          alias: ${{ secrets.ALIAS }}
           keyStorePassword: ${{ secrets.KEY_STORE_PASSWORD }}
           keyPassword: ${{ secrets.KEY_PASSWORD }}
 
