@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">Net Helper</string>
+    <string name="screen_title">Net Helper</string>
+    <string name="header_tagline">NETWORK UTILITY</string>
+    <string name="version_badge" translatable="false">v2.0</string>
+
+    <string name="nav_tab_scanner">Scanner</string>
+    <string name="nav_tab_converter">Manual</string>
+    <string name="nav_tab_signal">Signal</string>
+
+    <string name="scanner_section_title">Scanner &amp; Instant Result</string>
+    <string name="scanner_section_subtitle">Detect nearby fh_ networks and convert on tap</string>
+    <string name="scanner_instant_result_title">Instant Conversion</string>
+    <string name="scanner_instant_result_hint">Tap a detected fh_ network above to convert instantly</string>
+
+    <string name="converter_card_title">Manual SSID Converter</string>
+    <string name="converter_card_subtitle">One-way fh to wlan conversion</string>
+    <string name="converter_one_way_badge">fh → wlan</string>
+    <string name="converter_one_way_hint">One-way only (fh_ prefix or _fh suffix)</string>
+    <string name="input_placeholder_fh">Enter SSID (e.g. fh_55d4f0)</string>
+    <string name="clear_input_cd">Clear input</string>
+    <string name="paste_button_cd">Paste from clipboard</string>
+    <string name="scanner_button_scan">Scan fh_</string>
+    <string name="scanner_button_scanning">Scanning…</string>
+    <string name="scanner_state_scanning">Scanning nearby fh_ networks…</string>
+    <string name="scanner_state_empty">No fh_ networks found nearby</string>
+    <string name="scanner_state_permission">Precise Location &amp; Wi-Fi permission required</string>
+    <string name="scanner_state_precise_location">Enable Precise location to read nearby Wi-Fi</string>
+    <string name="scanner_state_wifi_off">Turn on Wi-Fi to scan nearby networks</string>
+    <string name="scanner_state_location_off">Turn on Location (GPS) to list nearby Wi-Fi</string>
+    <string name="scanner_rate_limited_notice">Scan rate-limited by Android — showing cached results</string>
+    <string name="scanner_action_allow">Allow</string>
+    <string name="scanner_action_settings">Settings</string>
+    <string name="radar_status_ready">Ready · fh_ filter</string>
+    <string name="radar_status_sweeping">Sweeping Wi-Fi…</string>
+    <string name="radar_status_detected">%1$d fh_ detected</string>
+    <string name="radar_status_blocked">Permission needed</string>
+    <string name="radar_status_wifi_off">Wi-Fi disabled</string>
+    <string name="radar_status_location_off">Location disabled</string>
+    <string name="radar_cached_badge">CACHED</string>
+    <string name="radar_minimize">Hide</string>
+    <string name="radar_minimize_cd">Minimize radar display</string>
+    <string name="radar_show">Radar</string>
+    <string name="radar_show_cd">Show radar display</string>
+    <string name="radar_scope_cd">Circular Wi-Fi radar display showing nearby fh_ networks</string>
+    <string name="convert_button">Convert</string>
+
+    <string name="result_section_title">Output</string>
+    <string name="result_empty_hint">Enter an SSID and tap Convert</string>
+    <string name="prefix_mode_prefix">fh_ prefix</string>
+    <string name="prefix_mode_suffix">_fh suffix</string>
+    <string name="prefix_mode_wlan_prefix">wlan prefix</string>
+    <string name="prefix_mode_wlan_suffix">_wlan suffix</string>
+    <string name="prefix_mode_raw">Direct segment</string>
+    <string name="warning_title">Notice</string>
+    <string name="warning_missing_segment">No segment found beside prefix or suffix</string>
+    <string name="warning_input_too_long">Input exceeds the 64-character limit</string>
+    <string name="warning_invalid_char">Character \'%1$s\' is not supported</string>
+    <string name="copy_button">Copy</string>
+    <string name="copied_label">Copied</string>
+    <string name="copied_snackbar">Copied to clipboard</string>
+
+    <string name="wifi_card_title">Wi-Fi Signal Meter</string>
+    <string name="wifi_card_badge_live">Live</string>
+    <string name="wifi_card_subtitle">Active connection telemetry</string>
+    <string name="wifi_refresh_cd">Refresh signal reading</string>
+    <string name="signal_rssi_label">Signal Strength</string>
+    <string name="signal_quality_strong">Strong</string>
+    <string name="signal_quality_medium">Medium</string>
+    <string name="signal_quality_weak">Weak</string>
+    <string name="signal_quality_offline">Offline</string>
+    <string name="signal_approx_label">Approx. %</string>
+    <string name="signal_band_label">Frequency</string>
+    <string name="signal_band_hint">Channel band</string>
+    <string name="signal_speed_label">Link Speed</string>
+    <string name="signal_speed_hint">Current PHY rate</string>
+    <string name="metric_unavailable">--</string>
+    <string name="wifi_status_live_note">Updating live RSSI, channel band, and link speed from Android Wi-Fi telemetry.</string>
+    <string name="wifi_status_offline_note">Connect to a Wi-Fi network to measure live signal strength, band, and link speed.</string>
+
+    <string name="history_title">Recent History</string>
+    <string name="clear_history">Clear</string>
+    <string name="history_empty">No conversions recorded in this session yet.</string>
+
+    <string name="language_cd">Switch language</string>
+    <string name="switch_to_light_cd">Switch to light mode</string>
+    <string name="switch_to_dark_cd">Switch to dark mode</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">العربية</string>
+
+    <string name="scanner_sorted_by_signal_hint">Sorted strongest to weakest signal</string>
+    <string name="scanner_nearest_badge">Nearest</string>
+
+    <string name="connection_info_title">Current Connection Info</string>
+    <string name="connection_info_subtitle">Active Wi-Fi IP &amp; routing details</string>
+    <string name="connection_info_offline">Connect to Wi-Fi to inspect local IP, gateway, band, and link speed.</string>
+    <string name="connection_ssid_label">Connected SSID</string>
+    <string name="connection_ssid_hidden">Hidden (Location permission required)</string>
+    <string name="connection_local_ip_label">Local IP Address</string>
+    <string name="connection_gateway_label">Gateway Address</string>
+    <string name="connection_copy_ip_cd">Copy local IP address</string>
+    <string name="connection_copy_gateway_cd">Copy gateway address</string>
+
+    <string name="banner_wifi_off_title">Wi-Fi is turned off</string>
+    <string name="banner_wifi_off_body">Enable Wi-Fi to scan nearby fh_ routers and measure signal.</string>
+    <string name="banner_action_enable_wifi">Enable Wi-Fi</string>
+    <string name="banner_location_off_title">Location (GPS) is off</string>
+    <string name="banner_location_off_body">Android requires Location on to scan nearby Wi-Fi networks.</string>
+    <string name="banner_action_enable_location">Turn On</string>
+    <string name="banner_permission_title">Permission required</string>
+    <string name="banner_permission_body">Awaiting permission for fh_ radar scanning, live Wi-Fi signal, and IP/gateway readouts.</string>
+    <string name="banner_action_grant_permission">Grant</string>
+    <string name="banner_offline_title">Not connected to Wi-Fi</string>
+    <string name="banner_offline_body">Manual conversion and scanning still work offline.</string>
+    <string name="banner_action_connect_wifi">Connect</string>
+
+    <string name="permission_state_locked_pill">Not Granted</string>
+    <string name="permission_state_granted_pill">Granted</string>
+    <string name="permission_active_title">Permissions Granted</string>
+    <string name="permission_active_body">fh_ radar, live Wi-Fi signal, and IP/gateway telemetry are active.</string>
+    <string name="permission_active_ready_pill">Active · Ready</string>
+    <string name="permission_scope_radar">fh_ Radar</string>
+    <string name="permission_scope_signal">Live Signal</string>
+    <string name="permission_scope_ip">IP &amp; GW</string>
+    <string name="telemetry_locked_pill">Locked</string>
+    <string name="telemetry_awaiting_permission">Awaiting permission</string>
+    <string name="wifi_status_permission_note">Grant Location &amp; Wi-Fi permission to unlock live RSSI, channel band, and link speed telemetry.</string>
+    <string name="connection_info_permission_locked">Grant Location &amp; Wi-Fi permission to unlock SSID, local IP, gateway, and active routing details.</string>
+</resources>
