@@ -1,0 +1,5 @@
+node_modules/
+dist/
+cert_base64.txt
+*.pfx
+*.p12

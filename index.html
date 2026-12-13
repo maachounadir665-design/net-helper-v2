@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Net Helper v2.0 — Desktop</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background-color: #050406;
+      background-image:
+        radial-gradient(ellipse 65% 55% at 78% 24%, rgba(190, 24, 93, 0.24), transparent 68%),
+        radial-gradient(ellipse 52% 48% at 28% 36%, rgba(109, 40, 217, 0.22), transparent 72%);
+      color: #f7f4f9;
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      padding: 24px;
+    }
+    .app-shell { max-width: 820px; margin: 0 auto; }
+    .header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 18px; border-radius: 16px;
+      background: rgba(14, 10, 18, 0.86);
+      border: 1px solid rgba(232, 121, 249, 0.18);
+      margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 16px; }
+    .badge {
+      font-size: 12px; font-weight: 700; color: #10b981;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      padding: 4px 12px; border-radius: 999px;
+    }
+    .panel {
+      padding: 24px; border-radius: 20px;
+      background: rgba(14, 10, 18, 0.86);
+      border: 1px solid rgba(244, 114, 182, 0.25);
+    }
+    .panel h1 { font-size: 22px; margin-bottom: 8px; }
+    .panel p { color: #b5a8c0; font-size: 14px; margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .stat-card {
+      padding: 16px; border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .stat-label { font-size: 12px; color: #9aa4b8; margin-bottom: 6px; }
+    .stat-val { font-size: 18px; font-weight: 800; color: #22d3ee; }
+    .btn {
+      border: none; border-radius: 12px; padding: 12px 20px;
+      background: #f7f4f9; color: #09060c; font-weight: 800; font-size: 14px;
+      cursor: pointer;
+    }
+    .btn:hover { background: #e2d8e8; }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="header">
+      <div class="brand">
+        <svg viewBox="0 0 240 240" width="34" height="34" xmlns="http://www.w3.org/2000/svg">
+          <rect x="12" y="12" width="216" height="216" rx="48" fill="#182232" />
+          <path d="M52 96 C86 58, 154 58, 188 96" fill="none" stroke="#22d3ee" stroke-width="14" stroke-linecap="round" />
+          <path d="M72 118 C98 90, 142 90, 168 118" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" />
+          <path d="M92 138 C108 120, 132 120, 148 138" fill="none" stroke="#22d3ee" stroke-width="14" stroke-linecap="round" />
+          <path d="M90 128 L90 156 C90 174 120 186 120 186 C120 186 150 174 150 156 L150 128" fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="round" />
+          <path d="M114 136 H126 V146 H136 V158 H126 V168 H114 V158 H104 V146 H114 Z" fill="#10b981" />
+          <path d="M113 153 L119 159 L134 143" fill="none" stroke="#182232" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>NET HELPER • WINDOWS EDITION</span>
+      </div>
+      <span class="badge" id="connBadge">متصل بالشبكة</span>
+    </header>
+
+    <main class="panel">
+      <h1>لوحة أدوات Net Helper v2.0</h1>
+      <p>نسخة سطح المكتب لنظام Windows — جاهزة لإضافة الميزات والأدوات التي تريدها.</p>
+
+      <div class="grid">
+        <div class="stat-card">
+          <div class="stat-label">حالة الاتصال</div>
+          <div class="stat-val" id="onlineStatus">--</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">زمن الاستجابة (Ping)</div>
+          <div class="stat-val" id="latencyVal">-- ms</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">نوع الشبكة</div>
+          <div class="stat-val" id="netType">--</div>
+        </div>
+      </div>
+
+      <button class="btn" id="testBtn">فحص الاتصال الآن</button>
+    </main>
+  </div>
+
+  <script>
+    async function runCheck() {
+      const onlineEl = document.getElementById('onlineStatus');
+      const latencyEl = document.getElementById('latencyVal');
+      const typeEl = document.getElementById('netType');
+      const badgeEl = document.getElementById('connBadge');
+
+      onlineEl.textContent = navigator.onLine ? 'Online ✓' : 'Offline ✕';
+      badgeEl.textContent = navigator.onLine ? 'متصل بالشبكة' : 'غير متصل';
+      typeEl.textContent = (navigator.connection && navigator.connection.effectiveType)
+        ? navigator.connection.effectiveType.toUpperCase()
+        : 'STANDARD';
+
+      const start = performance.now();
+      try {
+        await fetch('https://www.gstatic.com/generate_204', { mode: 'no-cors', cache: 'no-store' });
+        const ms = Math.round(performance.now() - start);
+        latencyEl.textContent = `${ms} ms`;
+      } catch {
+        latencyEl.textContent = 'Timeout';
+      }
+    }
+
+    document.getElementById('testBtn').addEventListener('click', runCheck);
+    runCheck();
+  </script>
+</body>
+</html>

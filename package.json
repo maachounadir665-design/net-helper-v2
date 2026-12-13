@@ -1,0 +1,21 @@
+{
+  "name": "net-helper-windows",
+  "version": "2.0.0",
+  "description": "Net Helper Desktop for Windows",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.nadirmaachou.nethelper.desktop",
+    "productName": "Net Helper",
+    "win": {
+      "target": "portable"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
