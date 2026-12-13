@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">Net Helper</string>
+    <string name="screen_title">Net Helper</string>
+    <string name="header_tagline">أداة تشخيص الشبكة</string>
+
+    <string name="nav_tab_scanner">الفحص</string>
+    <string name="nav_tab_converter">يدوي</string>
+    <string name="nav_tab_signal">الإشارة</string>
+
+    <string name="scanner_section_title">الفحص وإظهار نتيجة التحويل</string>
+    <string name="scanner_section_subtitle">التقاط شبكات fh_ القريبة وتحويلها بلمسة واحدة</string>
+    <string name="scanner_instant_result_title">نتيجة التحويل الفوري</string>
+    <string name="scanner_instant_result_hint">اضغط على أي شبكة fh_ مكتشفة أعلاه لعرض النتيجة فوراً</string>
+
+    <string name="converter_card_title">التحويل اليدوي</string>
+    <string name="converter_card_subtitle">تحويل أحادي الاتجاه من fh إلى wlan</string>
+    <string name="converter_one_way_badge">fh → wlan</string>
+    <string name="converter_one_way_hint">اتجاه واحد فقط (بادئة fh_ أو لاحقة _fh)</string>
+    <string name="input_placeholder_fh">أدخل اسم الشبكة (مثال: fh_55d4f0)</string>
+    <string name="clear_input_cd">مسح الإدخال</string>
+    <string name="paste_button_cd">لصق من الحافظة</string>
+    <string name="scanner_button_scan">فحص fh_</string>
+    <string name="scanner_button_scanning">جارٍ الفحص…</string>
+    <string name="scanner_state_scanning">جارٍ البحث عن شبكات fh_ القريبة…</string>
+    <string name="scanner_state_empty">لم يتم العثور على شبكات fh_ قريبة</string>
+    <string name="scanner_state_permission">يلزم إذن الموقع الدقيق والواي فاي للفحص</string>
+    <string name="scanner_state_precise_location">فعّل الموقع الدقيق لقراءة شبكات الواي فاي</string>
+    <string name="scanner_state_wifi_off">فعّل الواي فاي للبحث عن الشبكات القريبة</string>
+    <string name="scanner_state_location_off">فعّل خدمة الموقع (GPS) لعرض الشبكات</string>
+    <string name="scanner_rate_limited_notice">قيّد النظام تكرار الفحص — يتم عرض آخر نتائج محفوظة</string>
+    <string name="scanner_action_allow">سماح</string>
+    <string name="scanner_action_settings">الإعدادات</string>
+    <string name="radar_status_ready">جاهز · تصفية fh_</string>
+    <string name="radar_status_sweeping">جارٍ مسح الواي فاي…</string>
+    <string name="radar_status_detected">تم رصد %1$d شبكة fh_</string>
+    <string name="radar_status_blocked">يلزم الإذن</string>
+    <string name="radar_status_wifi_off">الواي فاي متوقف</string>
+    <string name="radar_status_location_off">الموقع متوقف</string>
+    <string name="radar_cached_badge">مخزّن</string>
+    <string name="radar_minimize">تصغير</string>
+    <string name="radar_minimize_cd">تصغير شاشة الرادار</string>
+    <string name="radar_show">الرادار</string>
+    <string name="radar_show_cd">إظهار شاشة الرادار</string>
+    <string name="radar_scope_cd">رادار واي فاي دائري يعرض شبكات fh_ القريبة</string>
+    <string name="convert_button">تحويل</string>
+
+    <string name="result_section_title">النتيجة</string>
+    <string name="result_empty_hint">أدخل اسم الشبكة واضغط على تحويل</string>
+    <string name="prefix_mode_prefix">بادئة fh_</string>
+    <string name="prefix_mode_suffix">لاحقة _fh</string>
+    <string name="prefix_mode_wlan_prefix">بادئة wlan</string>
+    <string name="prefix_mode_wlan_suffix">لاحقة _wlan</string>
+    <string name="prefix_mode_raw">مقطع مباشر</string>
+    <string name="warning_title">تنبيه</string>
+    <string name="warning_missing_segment">لم يتم العثور على مقطع بعد البادئة أو قبل اللاحقة</string>
+    <string name="warning_input_too_long">يتجاوز النص الحد الأقصى (64 رمزاً)</string>
+    <string name="warning_invalid_char">الرمز \'%1$s\' غير مدعوم</string>
+    <string name="copy_button">نسخ</string>
+    <string name="copied_label">تم النسخ</string>
+    <string name="copied_snackbar">تم النسخ إلى الحافظة</string>
+
+    <string name="wifi_card_title">قياس إشارة الواي فاي</string>
+    <string name="wifi_card_badge_live">مباشر</string>
+    <string name="wifi_card_subtitle">قياسات الاتصال النشط</string>
+    <string name="wifi_refresh_cd">تحديث قراءة الإشارة</string>
+    <string name="signal_rssi_label">قوة الإشارة</string>
+    <string name="signal_quality_strong">قوية</string>
+    <string name="signal_quality_medium">متوسطة</string>
+    <string name="signal_quality_weak">ضعيفة</string>
+    <string name="signal_quality_offline">غير متصل</string>
+    <string name="signal_approx_label">نسبة تقريبية</string>
+    <string name="signal_band_label">التردد</string>
+    <string name="signal_band_hint">نطاق القناة</string>
+    <string name="signal_speed_label">سرعة الربط</string>
+    <string name="signal_speed_hint">معدل الاتصال الحالي</string>
+    <string name="metric_unavailable">--</string>
+    <string name="wifi_status_live_note">تحديث مباشر لقوة الإشارة والنطاق وسرعة الربط من نظام أندرويد.</string>
+    <string name="wifi_status_offline_note">اتصل بشبكة واي فاي لقياس قوة الإشارة والنطاق وسرعة الربط مباشرة.</string>
+
+    <string name="history_title">السجل الأخير</string>
+    <string name="clear_history">مسح</string>
+    <string name="history_empty">لا توجد عمليات تحويل مسجلة في هذه الجلسة.</string>
+
+    <string name="language_cd">تغيير اللغة</string>
+    <string name="switch_to_light_cd">التبديل إلى الوضع الفاتح</string>
+    <string name="switch_to_dark_cd">التبديل إلى الوضع الداكن</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">العربية</string>
+
+    <string name="scanner_sorted_by_signal_hint">مرتّبة من أقوى إشارة إلى أضعفها</string>
+    <string name="scanner_nearest_badge">الأقرب</string>
+
+    <string name="connection_info_title">معلومات الاتصال الحالية</string>
+    <string name="connection_info_subtitle">عنوان IP المحلي والبوابة للشبكة النشطة</string>
+    <string name="connection_info_offline">اتصل بشبكة واي فاي لعرض عنوان IP المحلي والبوابة والنطاق وسرعة الربط.</string>
+    <string name="connection_ssid_label">الشبكة المتصلة</string>
+    <string name="connection_ssid_hidden">مخفية (يلزم إذن الموقع)</string>
+    <string name="connection_local_ip_label">عنوان IP المحلي</string>
+    <string name="connection_gateway_label">عنوان البوابة (Gateway)</string>
+    <string name="connection_copy_ip_cd">نسخ عنوان IP المحلي</string>
+    <string name="connection_copy_gateway_cd">نسخ عنوان البوابة</string>
+
+    <string name="banner_wifi_off_title">الواي فاي متوقف</string>
+    <string name="banner_wifi_off_body">فعّل الواي فاي للبحث عن شبكات fh_ وقياس قوة الإشارة.</string>
+    <string name="banner_action_enable_wifi">تفعيل الواي فاي</string>
+    <string name="banner_location_off_title">خدمة الموقع (GPS) متوقفة</string>
+    <string name="banner_location_off_body">يتطلب أندرويد تفعيل الموقع لعرض شبكات الواي فاي القريبة.</string>
+    <string name="banner_action_enable_location">تفعيل الموقع</string>
+    <string name="banner_permission_title">يلزم منح الإذن</string>
+    <string name="banner_permission_body">بانتظار الإذن لتشغيل رادار fh_، وقراءة الإشارة المباشرة، وعرض IP والبوابة.</string>
+    <string name="banner_action_grant_permission">منح الإذن</string>
+    <string name="banner_offline_title">غير متصل بالواي فاي</string>
+    <string name="banner_offline_body">التحويل اليدوي والفحص لا يزالان متاحين دون اتصال.</string>
+    <string name="banner_action_connect_wifi">اتصال</string>
+
+    <string name="permission_state_locked_pill">غير ممنوح</string>
+    <string name="permission_state_granted_pill">ممنوح</string>
+    <string name="permission_active_title">تم منح الأذونات</string>
+    <string name="permission_active_body">رادار fh_، وقوة الإشارة المباشرة، وبيانات IP والبوابة نشطة الآن.</string>
+    <string name="permission_active_ready_pill">نشط · جاهز</string>
+    <string name="permission_scope_radar">رادار fh_</string>
+    <string name="permission_scope_signal">إشارة مباشرة</string>
+    <string name="permission_scope_ip">IP والبوابة</string>
+    <string name="telemetry_locked_pill">مقفل</string>
+    <string name="telemetry_awaiting_permission">بانتظار الإذن</string>
+    <string name="wifi_status_permission_note">امنح إذن الموقع والواي فاي لفتح قراءات الإشارة المباشرة والتردد وسرعة الربط.</string>
+    <string name="connection_info_permission_locked">امنح إذن الموقع والواي فاي لعرض اسم الشبكة وعنوان IP المحلي والبوابة وتفاصيل الربط.</string>
+</resources>

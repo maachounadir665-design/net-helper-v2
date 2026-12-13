@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">Net Helper</string>
+    <string name="screen_title">Net Helper</string>
+    <string name="header_tagline">UTILITAIRE RÉSEAU</string>
+
+    <string name="nav_tab_scanner">Scanner</string>
+    <string name="nav_tab_converter">Manuel</string>
+    <string name="nav_tab_signal">Signal</string>
+
+    <string name="scanner_section_title">Scanner &amp; résultat</string>
+    <string name="scanner_section_subtitle">Détectez les réseaux fh_ et convertissez d\'un geste</string>
+    <string name="scanner_instant_result_title">Conversion instantanée</string>
+    <string name="scanner_instant_result_hint">Touchez un réseau fh_ détecté pour le convertir immédiatement</string>
+
+    <string name="converter_card_title">Convertisseur manuel</string>
+    <string name="converter_card_subtitle">Conversion unidirectionnelle fh vers wlan</string>
+    <string name="converter_one_way_badge">fh → wlan</string>
+    <string name="converter_one_way_hint">Sens unique uniquement (préfixe fh_ ou suffixe _fh)</string>
+    <string name="input_placeholder_fh">Saisir le SSID (ex. fh_55d4f0)</string>
+    <string name="clear_input_cd">Effacer la saisie</string>
+    <string name="paste_button_cd">Coller depuis le presse-papiers</string>
+    <string name="scanner_button_scan">Scanner fh_</string>
+    <string name="scanner_button_scanning">Analyse…</string>
+    <string name="scanner_state_scanning">Recherche des réseaux fh_ à proximité…</string>
+    <string name="scanner_state_empty">Aucun réseau fh_ trouvé à proximité</string>
+    <string name="scanner_state_permission">Localisation précise et Wi-Fi requis</string>
+    <string name="scanner_state_precise_location">Activez la position exacte pour lire le Wi-Fi</string>
+    <string name="scanner_state_wifi_off">Activez le Wi-Fi pour analyser les réseaux</string>
+    <string name="scanner_state_location_off">Activez la localisation (GPS) pour analyser</string>
+    <string name="scanner_rate_limited_notice">Limite Android atteinte — résultats en cache</string>
+    <string name="scanner_action_allow">Autoriser</string>
+    <string name="scanner_action_settings">Réglages</string>
+    <string name="radar_status_ready">Prêt · filtre fh_</string>
+    <string name="radar_status_sweeping">Balayage Wi-Fi…</string>
+    <string name="radar_status_detected">%1$d fh_ détecté(s)</string>
+    <string name="radar_status_blocked">Autorisation requise</string>
+    <string name="radar_status_wifi_off">Wi-Fi désactivé</string>
+    <string name="radar_status_location_off">Localisation désactivée</string>
+    <string name="radar_cached_badge">CACHE</string>
+    <string name="radar_minimize">Réduire</string>
+    <string name="radar_minimize_cd">Réduire le radar</string>
+    <string name="radar_show">Radar</string>
+    <string name="radar_show_cd">Afficher le radar</string>
+    <string name="radar_scope_cd">Radar Wi-Fi circulaire affichant les réseaux fh_ proches</string>
+    <string name="convert_button">Convertir</string>
+
+    <string name="result_section_title">Résultat</string>
+    <string name="result_empty_hint">Saisissez un SSID puis appuyez sur Convertir</string>
+    <string name="prefix_mode_prefix">Préfixe fh_</string>
+    <string name="prefix_mode_suffix">Suffixe _fh</string>
+    <string name="prefix_mode_wlan_prefix">Préfixe wlan</string>
+    <string name="prefix_mode_wlan_suffix">Suffixe _wlan</string>
+    <string name="prefix_mode_raw">Segment direct</string>
+    <string name="warning_title">Attention</string>
+    <string name="warning_missing_segment">Aucun segment trouvé avec le préfixe ou suffixe</string>
+    <string name="warning_input_too_long">La saisie dépasse la limite de 64 caractères</string>
+    <string name="warning_invalid_char">Le caractère \'%1$s\' n\'est pas pris en charge</string>
+    <string name="copy_button">Copier</string>
+    <string name="copied_label">Copié</string>
+    <string name="copied_snackbar">Copié dans le presse-papiers</string>
+
+    <string name="wifi_card_title">Mesure du signal Wi-Fi</string>
+    <string name="wifi_card_badge_live">Actif</string>
+    <string name="wifi_card_subtitle">Télémétrie de la connexion active</string>
+    <string name="wifi_refresh_cd">Actualiser le signal</string>
+    <string name="signal_rssi_label">Puissance du signal</string>
+    <string name="signal_quality_strong">Fort</string>
+    <string name="signal_quality_medium">Moyen</string>
+    <string name="signal_quality_weak">Faible</string>
+    <string name="signal_quality_offline">Hors ligne</string>
+    <string name="signal_approx_label">% approx.</string>
+    <string name="signal_band_label">Fréquence</string>
+    <string name="signal_band_hint">Bande du canal</string>
+    <string name="signal_speed_label">Débit lien</string>
+    <string name="signal_speed_hint">Vitesse PHY actuelle</string>
+    <string name="metric_unavailable">--</string>
+    <string name="wifi_status_live_note">Mise à jour en direct du RSSI, de la bande et du débit depuis la télémétrie Wi-Fi Android.</string>
+    <string name="wifi_status_offline_note">Connectez-vous à un réseau Wi-Fi pour mesurer le signal, la bande et le débit en direct.</string>
+
+    <string name="history_title">Historique récent</string>
+    <string name="clear_history">Effacer</string>
+    <string name="history_empty">Aucune conversion enregistrée dans cette session.</string>
+
+    <string name="language_cd">Changer de langue</string>
+    <string name="switch_to_light_cd">Passer en mode clair</string>
+    <string name="switch_to_dark_cd">Passer en mode sombre</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">العربية</string>
+
+    <string name="scanner_sorted_by_signal_hint">Triés du signal le plus fort au plus faible</string>
+    <string name="scanner_nearest_badge">Plus proche</string>
+
+    <string name="connection_info_title">Infos de connexion actuelles</string>
+    <string name="connection_info_subtitle">IP locale et passerelle Wi-Fi actives</string>
+    <string name="connection_info_offline">Connectez-vous au Wi-Fi pour afficher l\'IP locale, la passerelle, la bande et le débit.</string>
+    <string name="connection_ssid_label">SSID connecté</string>
+    <string name="connection_ssid_hidden">Masqué (localisation requise)</string>
+    <string name="connection_local_ip_label">Adresse IP locale</string>
+    <string name="connection_gateway_label">Passerelle (Gateway)</string>
+    <string name="connection_copy_ip_cd">Copier l\'adresse IP locale</string>
+    <string name="connection_copy_gateway_cd">Copier l\'adresse de la passerelle</string>
+
+    <string name="banner_wifi_off_title">Le Wi-Fi est désactivé</string>
+    <string name="banner_wifi_off_body">Activez le Wi-Fi pour scanner les réseaux fh_ et mesurer le signal.</string>
+    <string name="banner_action_enable_wifi">Activer</string>
+    <string name="banner_location_off_title">Localisation (GPS) désactivée</string>
+    <string name="banner_location_off_body">Android exige la localisation active pour détecter les réseaux Wi-Fi.</string>
+    <string name="banner_action_enable_location">Activer</string>
+    <string name="banner_permission_title">Autorisation requise</string>
+    <string name="banner_permission_body">En attente d\'autorisation pour le radar fh_, le signal Wi-Fi et les infos IP/passerelle.</string>
+    <string name="banner_action_grant_permission">Autoriser</string>
+    <string name="banner_offline_title">Non connecté au Wi-Fi</string>
+    <string name="banner_offline_body">La conversion manuelle et le scan restent utilisables hors ligne.</string>
+    <string name="banner_action_connect_wifi">Connecter</string>
+
+    <string name="permission_state_locked_pill">Non accordée</string>
+    <string name="permission_state_granted_pill">Accordée</string>
+    <string name="permission_active_title">Autorisations accordées</string>
+    <string name="permission_active_body">Radar fh_, signal Wi-Fi en direct et télémétrie IP/passerelle actifs.</string>
+    <string name="permission_active_ready_pill">Actif · Prêt</string>
+    <string name="permission_scope_radar">Radar fh_</string>
+    <string name="permission_scope_signal">Signal direct</string>
+    <string name="permission_scope_ip">IP &amp; GW</string>
+    <string name="telemetry_locked_pill">Verrouillé</string>
+    <string name="telemetry_awaiting_permission">En attente d\'autorisation</string>
+    <string name="wifi_status_permission_note">Accordez la localisation et le Wi-Fi pour afficher le RSSI, la bande et le débit en direct.</string>
+    <string name="connection_info_permission_locked">Accordez la localisation et le Wi-Fi pour afficher le SSID, l\'IP locale et la passerelle.</string>
+</resources>

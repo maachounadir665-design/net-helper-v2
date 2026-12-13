@@ -1,0 +1,6 @@
+{
+  "name": "Net Helper",
+  "description": "أداة لفحص وتحويل أسماء شبكات الواي فاي (fh_ / _fh) إلى صيغة wlan بسهولة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
