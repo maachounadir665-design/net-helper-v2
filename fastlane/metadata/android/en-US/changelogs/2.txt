@@ -1,0 +1,1 @@
+Version 2.0: fh_ scanning, local default-password check, signal, band and link speed, local IP and gateway. Arabic, English and French.

@@ -1,0 +1,5 @@
+Many FiberHome routers broadcast a Wi-Fi name starting with fh_ and ship with a factory default password that can be derived from that name (CVE-2025-63353). If the owner never changed it, anyone nearby can work it out.
+
+Net Helper lets owners check their own network: scan nearby fh_ networks, convert an fh_ name locally to see whether the default password is still in use, measure live signal, band and link speed, and see local IP and gateway.
+
+Fully offline — no INTERNET permission, no ads, no analytics, no tracking. Free and open source for Android, in Arabic, English and French.
